@@ -1,0 +1,15 @@
+INSTRUÇÕES DE IMPORTAÇÃO MANUAL
+
+Se você não estiver usando a VM pré-configurada (.ova) e quiser instalar o banco de dados manualmente em um servidor Linux (Debian/Ubuntu) com MariaDB/MySQL instalado:
+
+1. Acesse o terminal do servidor.
+2. Logue no MySQL como root:
+   $ sudo mysql -u root
+
+3. Copie e cole o conteúdo do arquivo 'schema.sql' para criar a estrutura.
+
+4. Copie e cole o conteúdo do arquivo 'permissions.sql' para configurar o acesso da aplicação web.
+
+Alternativamente, via linha de comando direto:
+$ sudo mysql < database/schema.sql
+$ sudo mysql < database/permissions.sql

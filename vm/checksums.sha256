@@ -1,0 +1,4 @@
+# Checksum SHA256 para verificação de integridade do arquivo .ova
+# Use o comando 'sha256sum -c checksums.sha256' para verificar.
+
+A87F1A304967D5B5DFAA5BC99ACFA0B6E44B15D52BC4A4522763EC43FBBB0214  SICCT.ova
