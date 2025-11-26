@@ -25,7 +25,7 @@ O sistema foi intencionalmente projetado com falhas de segurança comuns em inte
 ├── config_samples/       # Exemplos das configurações vulneráveis (Apache/Vsftpd/PHP)
 ├── vm/                   # Instruções de download da VM (.ova) e hashes de integridade
 └── README.md             # Documentação oficial
-
+```
 ## 🚀 Instalação e Uso
 
 ### Opção 1: Importar a Máquina Virtual (Recomendado)
